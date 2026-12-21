@@ -131,3 +131,26 @@ composer check:phpstan
 ## License
 
 GPL-2.0-or-later, see [LICENSE](LICENSE).
+
+<!-- bm1-verweise:start -->
+
+## More from BM1
+
+| Project | Purpose |
+| ------- | ------- |
+| [RatingStar TYPO3](https://github.com/BM1-de/ratingstar-typo3) | Display the RatingStar seal in TYPO3 |
+| [ProvenExpert for TYPO3](https://github.com/BM1-de/provenexpert) | Render ProvenExpert ratings on the server |
+| [TYPO3 Website Migration Script](https://github.com/BM1-de/typo3c-dev-update) | Copy a TYPO3 site and run database and Composer updates |
+| [Fedbk](https://github.com/BM1-de/fedbk-extension) | Send website feedback with a screenshot from your browser |
+
+## About BM1
+
+<a href="https://bm1.de"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/bm1/logo-bm1-negativ.svg"><img src="docs/bm1/logo-bm1.svg" alt="BM1" width="180"></picture></a>
+
+Built and maintained by [BM1](https://bm1.de), Baumgärtner Marketing GmbH from
+Bayreuth, Germany: an agency for [websites](https://bm1.de/websites/),
+[web development](https://bm1.de/webentwicklung/), [SEO](https://bm1.de/seo/)
+and [custom digital solutions](https://bm1.de/digitale-spezial-themen/). If you need
+help with TYPO3, your website or a custom integration, [talk to us](https://bm1.de/kontakt/).
+
+<!-- bm1-verweise:end -->
